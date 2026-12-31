@@ -1,0 +1,493 @@
+{
+  "Nav": {
+    "brand": {
+      "line1": "శుభ",
+      "line2": "కల్యాణ"
+    },
+    "redirecting": "మీ ఖాతాకు మళ్లించబడుతోంది...",
+    "aboutUs": "మా గురించి",
+    "help": "సహాయం",
+    "login": "లాగిన్ చేయండి",
+    "registerFree": "ఉచితంగా నమోదు చేసుకోండి"
+  },
+  "Hero": {
+    "title": "కర్ణాటకలో అత్యంత విశ్వసనీయమైన వివాహ సేవ",
+    "firstName": "మొదటి పేరు",
+    "firstNamePlaceholder": "మొదటి పేరు నమోదు చేయండి",
+    "mobileNumber": "మొబైల్ నంబర్",
+    "profileFor": "ఎవరి కోసం ప్రొఫైల్",
+    "lookingFor": "వెతుకుతున్నది",
+    "motherTongue": "మీ మాతృభాషను ఎంచుకోండి",
+    "letsBegin": "ప్రారంభిద్దాం",
+    "invalidName": "సరైన పేరును నమోదు చేయండి (అక్షరాలు మాత్రమే)",
+    "invalidMobile": "సరైన 10 అంకెల మొబైల్ నంబర్‌ను నమోదు చేయండి",
+    "nameRequired": "దయచేసి మొదటి పేరు నమోదు చేయండి",
+    "mobileRequired": "దయచేసి మొబైల్ నంబర్ నమోదు చేయండి",
+    "invalidIndianMobile": "6, 7, 8 లేదా 9 తో ప్రారంభమయ్యే సరైన భారతీయ మొబైల్ నంబర్‌ను నమోదు చేయండి"
+  },
+  "ComingSoon": {
+    "title": "మేము త్వరలో వస్తున్నాము!",
+    "description": "నమ్మకమైన ప్రొఫైల్‌లు మరియు అర్థవంతమైన అనుబంధాల ద్వారా మీకు సరైన జీవిత భాగస్వామిని కనుగొనండి. ప్రేమ, నమ్మకం మరియు అందమైన భవిష్యత్తు వైపు మీ ప్రయాణాన్ని ప్రారంభించండి.",
+    "days": "రోజులు",
+    "hours": "గంటలు",
+    "minutes": "నిమిషాలు",
+    "seconds": "సెకన్లు",
+    "countdownLabel": "ప్రారంభానికి మిగిలిన సమయం",
+    "liveTitle": "మేము ఇప్పుడు లైవ్‌లో ఉన్నాము!",
+    "liveSubtitle": "శుభకళ్యాణానికి స్వాగతం. మీ ప్రయాణం ఈరోజే మొదలవుతుంది."
+  },
+  "LaunchLock": {
+    "registerTitle": "రిజిస్ట్రేషన్ ప్రారంభంలో తెరుచుకుంటుంది",
+    "registerMessage": "శుభకళ్యాణం లైవ్ అయిన వెంటనే మీరు రిజిస్టర్ చేసుకోవచ్చు. మీకు స్వాగతం పలకడానికి ఎదురుచూస్తున్నాం!",
+    "loginTitle": "లాగిన్ ప్రారంభంలో తెరుచుకుంటుంది",
+    "loginMessage": "శుభకళ్యాణం లైవ్ అయిన వెంటనే మీరు లాగిన్ అవ్వవచ్చు. దయచేసి అప్పుడు మళ్లీ రండి.",
+    "opensOn": "{date}న లైవ్ అవుతుంది",
+    "ok": "సరే",
+    "backHome": "హోమ్‌కి తిరిగి వెళ్ళండి"
+  },
+  "login": {
+    "welcomeBack": "తిరిగి స్వాగతం",
+    "mobileOrEmailPlaceholder": "మొబైల్ నంబర్ లేదా ఇమెయిల్ ఐడిని నమోదు చేయండి",
+    "continue": "కొనసాగించండి",
+    "pleaseWait": "దయచేసి వేచి ఉండండి...",
+    "logInWithOtp": "OTPతో లాగిన్ చేయండి",
+    "logInWithOtpTitle": "OTPతో లాగిన్ చేయండి",
+    "enterMpin": "మీ MPINని నమోదు చేయండి",
+    "logIn": "లాగిన్ చేయండి",
+    "forgotMpin": "MPIN మర్చిపోయారా?",
+    "back": "వెనుకకు",
+    "otpSentTo": "{mobile} కు OTP పంపబడింది",
+    "enterOtp": "OTPని నమోదు చేయండి",
+    "verifying": "ధృవీకరిస్తోంది...",
+    "resendOtp": "OTPని మళ్ళీ పంపండి",
+    "brandName": "శుభ కల్యాణ",
+    "testingOtpLabel": "టెస్టింగ్ OTP",
+    "testingOtpDefaultMessage": "ఈ OTP అభివృద్ధి/పరీక్ష ప్రయోజనాల కోసం మాత్రమే.",
+    "reviewTitle": "Profile Under Review",
+    "reviewBody": "Your profile is currently under review. You will be able to log in once it has been approved.",
+    "reviewThanks": "Thank you for your patience.",
+    "ok": "OK",
+    "kindlySignUp": "Kindly Sign Up.",
+    "errors": {
+      "mobileRequired": "మొబైల్ నంబర్ లేదా ఇమెయిల్ నమోదు చేయడం అవసరం",
+      "invalidEmail": "దయచేసి సరైన ఇమెయిల్ ఐడిని నమోదు చేయండి",
+      "invalidMobile": "దయచేసి సరైన 10 అంకెల మొబైల్ నంబర్‌ను నమోదు చేయండి",
+      "mpinRequired": "MPIN నమోదు చేయడం అవసరం",
+      "otpRequired": "OTP నమోదు చేయడం అవసరం"
+    }
+  },
+  "FAQ": {
+    "titleBold": "అన్నీ",
+    "titleNormal": "మీరు తెలుసుకోవలసినవి !",
+    "items": [
+      {
+        "question": "శుభకల్యాణ మ్యాట్రిమోనీలో ఎందుకు నమోదు చేసుకోవాలి?",
+        "answer": "శుభకల్యాణ మ్యాట్రిమోనీ కర్ణాటకలో అగ్రగామి మ్యాచ్‌మేకింగ్ ప్లాట్‌ఫారమ్, జీవిత భాగస్వామిని వెతుకుతున్న వ్యక్తుల ప్రత్యేక అవసరాలు మరియు సవాళ్లను అర్థం చేసుకోవడానికి కట్టుబడి ఉంది."
+      },
+      {
+        "question": "శుభకల్యాణ మ్యాట్రిమోనీ నమ్మదగిన మ్యాచ్‌మేకింగ్ ప్లాట్‌ఫారమా?",
+        "answer": "అవును, శుభకల్యాణ మ్యాట్రిమోనీ ప్రొఫైల్ ధృవీకరణ ప్రక్రియతో అత్యంత నమ్మదగిన మ్యాచ్‌మేకింగ్ ప్లాట్‌ఫారమ్. Shubhakalyana.com సురక్షితమైన మరియు నమ్మదగిన అనుభవాన్ని నిర్ధారిస్తుంది మరియు జీవిత భాగస్వామిని కనుగొనడానికి ఆధునిక మరియు వ్యక్తిగతీకరించిన విధానాన్ని అందిస్తుంది."
+      },
+      {
+        "question": "శుభకల్యాణ మ్యాట్రిమోనీలో ఎలా నమోదు చేసుకోవాలి?",
+        "answer": "నమోదు చేసుకోవడానికి, Shubhakalyana.com లో లాగిన్ అవ్వండి లేదా Play Store లేదా App Store నుండి శుభ కళ్యాణ యాప్‌ను డౌన్‌లోడ్ చేసుకుని, అవసరమైన వివరాలను పూరించి మీ ప్రొఫైల్‌ను పూర్తి చేయండి."
+      },
+      {
+        "question": "శుభకల్యాణ మ్యాట్రిమోనీ ఉచిత నమోదును అందిస్తుందా?",
+        "answer": "అవును. శుభకల్యాణ మ్యాట్రిమోనీలో నమోదు పూర్తిగా ఉచితం."
+      },
+      {
+        "question": "ఉచిత సభ్యత్వం మరియు చెల్లింపు సభ్యత్వం మధ్య తేడా ఏమిటి?",
+        "answer": "",
+        "sections": [
+          {
+            "heading": "\"ఉచిత సభ్యత్వం\" మిమ్మల్ని ఇవి చేయడానికి అనుమతిస్తుంది..",
+            "points": [
+              "ప్రొఫైల్‌ను సృష్టించడం",
+              "ఇతర ప్రొఫైల్‌ల ప్రాథమిక సమాచారాన్ని బ్రౌజ్ చేసి చూడవచ్చు."
+            ]
+          },
+          {
+            "heading": "\"చెల్లింపు సభ్యత్వం\" మీకు మరెన్నో అందిస్తుంది...",
+            "points": [
+              "సంప్రదింపు సమాచారం, చిరునామా మరియు ఫోటోలతో సహా పూర్తి ప్రొఫైల్ వివరాలను చూడవచ్చు.",
+              "ఆ ప్రొఫైల్ మీ అభ్యర్థనను అంగీకరించిన తర్వాత ఆసక్తి చూపిన ప్రొఫైల్‌తో చాట్ చేయవచ్చు.",
+              "ఆసక్తి చూపిన ప్రొఫైల్‌లకు సందేశాలు పంపవచ్చు మరియు వారి సందేశాలకు స్పందించవచ్చు.",
+              "మతం, నగరం, సంఘం, విద్య మరియు అనేక ఇతర నిర్దిష్ట ప్రమాణాల ఆధారంగా మ్యాచ్‌ల కోసం శోధించవచ్చు.",
+              "ప్రాధాన్యత కస్టమర్ మద్దతు."
+            ]
+          }
+        ]
+      },
+      {
+        "question": "శుభకల్యాణ మ్యాట్రిమోనీలో ప్రొఫైల్‌కు \"ధృవీకరించబడింది\" ట్యాగ్ ఎలా వస్తుంది?",
+        "answer": "ఆధార్ మరియు సెల్ఫీ వీడియో ప్రామాణీకరణను పూర్తి చేసిన తర్వాత, మరియు మా అంకితమైన ధృవీకరణ బృందం ప్రభుత్వం జారీ చేసిన పత్రాలను ధృవీకరించిన తర్వాతే ప్రొఫైల్‌కు 'ధృవీకరించబడింది' ట్యాగ్ ఇవ్వబడుతుంది."
+      }
+    ]
+  },
+  "AppDownload": {
+    "title": "సరైన జోడీకి మరింత దగ్గరగా ఉండండి!",
+    "subtitle": "మీరు ఎక్కడికి వెళ్ళినా మీ మ్యాచ్‌లు మరియు సంభాషణలను నిర్వహించండి.",
+    "downloadNow": "ఇప్పుడే యాప్‌ను డౌన్‌లోడ్ చేయండి"
+  },
+  "Feature": {
+    "titlePrefix": "శుభ కళ్యాణను",
+    "titleBrand": "",
+    "titleSuffix": "వేరుగా చేసేది ఏమిటి?",
+    "items": [
+      {
+        "line1": "ధృవీకరించబడిన",
+        "line2": "ప్రొఫైల్‌లు"
+      },
+      {
+        "line1": "కుల ఆధారిత",
+        "line2": "మ్యాచ్‌మేకింగ్"
+      },
+      {
+        "line1": "రిలేషన్‌షిప్ మేనేజర్",
+        "line2": "సపోర్ట్"
+      }
+    ]
+  },
+  "Contact": {
+    "titleBold": "సంప్రదించండి",
+    "titleNormal": "!",
+    "name": "పేరు",
+    "namePlaceholder": "మీ పేరును నమోదు చేయండి",
+    "phoneNumber": "ఫోన్ నంబర్",
+    "phonePlaceholder": "+91",
+    "message": "సందేశం",
+    "messagePlaceholder": "ఒక సందేశం రాయండి",
+    "sendMessage": "సందేశం పంపండి",
+    "sending": "పంపబడుతోంది...",
+    "successAlert": "సందేశం విజయవంతంగా పంపబడింది!",
+    "errorAlert": "సందేశం పంపడంలో విఫలమైంది. మళ్ళీ ప్రయత్నించండి."
+  },
+  "CasteBrowse": {
+    "titleBold": "బ్రౌజ్ చేయండి",
+    "titleNormal": "సముదాయ-నిర్దిష్ట సంబంధాలు",
+    "castes": [
+      {
+        "slug": "lingayat",
+        "label": "లింగాయత్"
+      },
+      {
+        "slug": "vokkaliga",
+        "label": "వొక్కలిగ"
+      },
+      {
+        "slug": "brahmin",
+        "label": "బ్రాహ్మణ"
+      },
+      {
+        "slug": "kuruba",
+        "label": "కురుబ"
+      },
+      {
+        "slug": "bunt",
+        "label": "బంట్"
+      },
+      {
+        "slug": "vishwakarma",
+        "label": "విశ్వకర్మ"
+      }
+    ]
+  },
+  "Footer": {
+    "brand": {
+      "line1": "శుభ",
+      "line2": "కల్యాణ"
+    },
+    "tagline": "వ్యక్తులు మరియు కుటుంబాలకు అర్థవంతమైన మరియు ధృవీకరించబడిన వైవాహిక సంబంధాలను కనుగొనడంలో సహాయపడుతోంది.",
+    "contactUsAt": "మమ్మల్ని సంప్రదించండి",
+    "quickLinksTitle": "త్వరిత లింకులు",
+    "quickLinks": [
+      {
+        "label": "హోమ్",
+        "href": "/"
+      },
+      {
+        "label": "మ్యాచ్‌లను శోధించండి",
+        "href": "/search"
+      },
+      {
+        "label": "సభ్యత్వ ప్రణాళికలు",
+        "href": "/membership"
+      },
+      {
+        "label": "మా గురించి",
+        "href": "/about"
+      },
+      {
+        "label": "మమ్మల్ని సంప్రదించండి",
+        "href": "/contact"
+      }
+    ],
+    "casteLinksTitle": "కుల లింకులు",
+    "casteLinks": [
+      {
+        "label": "లింగాయత్ మ్యాట్రిమోని",
+        "href": "/lingayat"
+      },
+      {
+        "label": "వొక్కలిగ మ్యాట్రిమోని",
+        "href": "/vokkaliga"
+      },
+      {
+        "label": "బ్రాహ్మణ మ్యాట్రిమోని",
+        "href": "/brahmin"
+      },
+      {
+        "label": "కురుబ మ్యాట్రిమోని",
+        "href": "/kuruba"
+      }
+    ],
+    "supportLinksTitle": "మద్దతు & చట్టపరమైన",
+    "supportLinks": [
+      {
+        "label": "గోప్యతా విధానం",
+        "href": "/privacy"
+      },
+      {
+        "label": "నిబంధనలు & షరతులు",
+        "href": "/terms"
+      },
+      {
+        "label": "వాపసు విధానం",
+        "href": "/refund"
+      },
+      {
+        "label": "వినియోగదారుని నివేదించండి",
+        "href": "/report"
+      }
+    ],
+    "downloadAppTitle": "మా యాప్‌ను డౌన్‌లోడ్ చేయండి",
+    "downloadAppTagline": "మ్యాచ్‌లను బ్రౌజ్ చేయండి మరియు ఎప్పుడైనా కనెక్ట్ అయి ఉండండి.",
+    "appStore": "యాప్ స్టోర్",
+    "googlePlay": "గూగుల్ ప్లే",
+    "copyright": "© 2026 శుభకళ్యాణ. అన్ని హక్కులు రిజర్వ్ చేయబడ్డాయి."
+  },
+  "CastePage": {
+    "findMeaningful": "అర్థవంతమైన",
+    "matchesSuffix": "మ్యాచ్‌లు",
+    "createProfile": "ప్రొఫైల్ సృష్టించండి",
+    "browseMatches": "మ్యాచ్‌లను బ్రౌజ్ చేయండి",
+    "exploreBold": "అన్వేషించండి",
+    "exploreSubtitle": "వివాహ ప్రొఫైల్‌లను వీటి ద్వారా",
+    "casteIndicatorLabel": "కులం",
+    "statActiveProfiles": "క్రియాశీల {caste} ప్రొఫైల్‌లు",
+    "statVerifiedMembers": "ధృవీకరించబడిన సభ్యులు",
+    "statInterestsSent": "పంపిన ఆసక్తులు",
+    "statSuccessfulConnections": "విజయవంతమైన సంబంధాలు",
+    "descriptionTemplate": "ధృవీకరించబడిన ప్రొఫైల్‌లు, నమ్మదగిన సంబంధాలు మరియు {caste} కులం కోసం రూపొందించిన సురక్షిత మ్యాచ్‌మేకింగ్ అనుభవం."
+  },
+  "about": {
+    "hero": {
+      "titleHighlight": "About",
+      "titleRest": "Us",
+      "description": "We are a matrimonial platform focused on helping individuals and families find genuine, compatible life partners through verified profiles and a structured matchmaking process."
+    },
+    "carousel": {
+      "imageAlt": "Matrimony Photo",
+      "prev": "Previous Image",
+      "next": "Next Image"
+    },
+    "story": {
+      "titleHighlight": "Our",
+      "titleRest": "Story",
+      "p1": "Shubhakalyana Matrimony Services Private Limited is Karnataka's leading matchmaking platform, committed to helping individuals and families find suitable life partners through a trustworthy, transparent, and personalized experience.",
+      "highlight1": "We believe every successful marriage begins with the right connection.",
+      "p2": "Choosing the right partner should be based on trust, compatibility, and shared values. Marriage is not just the union of two individuals—it is the coming together of two families, cultures, and dreams.",
+      "p3": "With a commitment to integrity, privacy, and excellence, we carefully assist our members in finding partners who share their values, aspirations, and life goals. By combining traditional family values with modern technology, we make the journey of finding a life partner simple, safe, and stress-free.",
+      "p4": "Our platform combines advanced technology with personalized support to make partner searching safe, meaningful, and user-friendly. Every profile is handled with utmost care and privacy, ensuring a reliable experience for our members.",
+      "p5": "We are more than just a matrimony platform—we are a trusted companion in one of life's most important decisions.",
+      "missionTitle": "Our Mission:",
+      "missionDesc": "To provide a secure, trustworthy, and effective matchmaking platform for individuals and families while upholding values of trust, integrity, and excellence.",
+      "promiseTitle": "Our Promise:",
+      "promiseDesc": "“Every profile represents a dream, every connection is built on trust, and every successful match is a step towards a lifetime of happiness.”",
+      "visionTitle": "Our Vision:",
+      "visionDesc": "To become one of the most trusted matrimonial service providers by creating meaningful connections that lead to happy and lasting marriages.",
+      "tagline": "Shubhakalyana Matrimony Private Limited – Connecting Hearts, Uniting Families, Creating Lifetime Bonds."
+    },
+    "values": {
+      "titlePrefix": "Why Choose",
+      "titleHighlight": "Shubhakalyana Matrimony?",
+      "subtitle": "Our Core Values…",
+      "item1Bold": "Verified & Authentic Profiles:",
+      "item1Text": "Building trust and confidence through authenticity and transparency.",
+      "item2Bold": "Safe & Secure Platform:",
+      "item2Text": "Protecting member information with strict privacy measures.",
+      "item3Bold": "Personalized Support & Guidance:",
+      "item3Text": "Handling every interaction with honesty and professionalism.",
+      "item4Bold": "Customer-First Approach:",
+      "item4Text": "Dedicated commitment to delivering quality service and continuous support.",
+      "item5Bold": "Ethical & Transparent Practices:",
+      "item5Text": "Continuously improving to provide the best matchmaking experience.",
+      "item6Text": "Focusing on long-term compatibility and meaningful, lasting relationships.",
+      "bannerLine1": "“Connecting the right people. Creating happy families. Celebrating lifelong togetherness.”",
+      "bannerLine2": "“Where trust meets tradition and every couple begins a new journey.”"
+    },
+    "brand": {
+      "logoAlt": "Shubhakalyana Logo",
+      "titlePrefix": "About",
+      "titleHighlight": "Shubhakalyana",
+      "mission": "To create a safe and reliable space where people can find serious relationships with confidence, clarity, and trust"
+    },
+    "trust": {
+      "titlePrefix": "Why",
+      "titleHighlight": "Families Trust",
+      "titleSuffix": "Us",
+      "subtitle": "Uniting families with transparency and care.",
+      "cards": {
+        "verified": {
+          "title": "100% Verified Profiles",
+          "desc": "Every profile undergoes thorough background checks."
+        },
+        "secure": {
+          "title": "Safe & Secure",
+          "desc": "Your data privacy is strictly protected."
+        },
+        "caste": {
+          "title": "Community Specific",
+          "desc": "Find appropriate matches based on traditional values."
+        },
+        "transparent": {
+          "title": "Transparent Process",
+          "desc": "No hidden costs or unverified details."
+        }
+      }
+    },
+    "faq": {
+      "titleHighlight": "Frequently Asked",
+      "titleSuffix": "Questions",
+      "items": [
+        {
+          "question": "Why to register on Shubhakalyana Matrimony?",
+          "answer": "Shubhakalyana Matrimony is Karnataka’s leading matchmaking platform, committed to understanding the requirements of individuals and families to find their ideal life partner."
+        },
+        {
+          "question": "Is Shubhakalyana Matrimony is a trustworthy matchmaking platform?",
+          "answer": "YES, Shubhakalyana Matrimony is a highly trustworthy matchmaking platform with a profile verification process. Shubhakalyana.com ensures a safe and reliable experience and it offers a modern and personalized approach to matchmaking."
+        },
+        {
+          "question": "How to register on Shubhakalyana Matrimony?",
+          "answer": "To register, simply log in at Shubhakalyana.com or download the Shubha Kalyana app from the Play Store or App Store, and complete your profile by filling in the required details."
+        },
+        {
+          "question": "Does Shubhakalyana Matrimony offer free registration?",
+          "answer": "YES. Registration on Shubhakalyana matrimony is absolutely FREE."
+        },
+        {
+          "question": "What is the difference between free membership vs paid membership?",
+          "answer": "\"Free Membership\" allows you to:\n1. Create a profile\n2. Browse and view the basic information of other profiles.\n\n\"Paid membership\" offers you a lot more:\n1. Can view complete profile details, including contact information, address, and photos.\n2. Can chat with an interested profile once the request has been accepted by that profile.\n3. Can send messages to interested profiles and respond to messages they receive.\n4. Search for matches by religion, city, community, education and many other specific parameters.\n5. Priority customer support."
+        },
+        {
+          "question": "How does a profile have the “Verified” tag on Shubhakalyana Matrimony?",
+          "answer": "A profile is awarded the ‘Verified’ tag only after completing verification, followed by verification of government-issued documents by our dedicated verification team."
+        }
+      ]
+    },
+    "contact": {
+      "titleHighlight": "సంప్రదించండి",
+      "titleSuffix": "!",
+      "imageAlt": "వివాహ జంట",
+      "form": {
+        "nameLabel": "పేరు",
+        "namePlaceholder": "మీ పేరును నమోదు చేయండి",
+        "phoneLabel": "ఫోన్ నంబర్",
+        "phonePlaceholder": "+91",
+        "messageLabel": "సందేశం",
+        "messagePlaceholder": "ఒక సందేశం రాయండి",
+        "submitButton": "సందేశం పంపండి"
+      }
+    }
+  },
+  "onboarding": {
+    "review": {
+      "title": "Profile Under Review",
+      "body": "Your profile is currently under review. You will be able to log in once it has been approved.",
+      "thanks": "Thank you for your patience.",
+      "ok": "OK"
+    },
+    "common": {
+      "continue": "Continue",
+      "submit": "Submit",
+      "pleaseWait": "Please wait...",
+      "sending": "Sending...",
+      "verifying": "Verifying...",
+      "verify": "Verify",
+      "getOtp": "Get OTP",
+      "resend": "Resend",
+      "enterOtp": "Enter OTP",
+      "chooseFromListInstead": "Choose from list instead",
+      "agreementPrefix": "By creating an account, you agree to our",
+      "privacyPolicy": "Privacy Policy",
+      "and": "and",
+      "tc": "T&C",
+      "disclaimer": "Shubhakalyana is built for genuine match makers. Any falsification or commercial use or marriage bureaus are strictly prohibited & may reported to law enforcement",
+      "closeTitle": "Close registration?",
+      "closeNo": "No, continue",
+      "closeYes": "Yes, close"
+    },
+    "step0": {
+      "title": "This",
+      "highlight": "profile",
+      "suffix": "is for ?",
+      "gender": "Gender",
+      "male": "Male",
+      "female": "Female",
+      "myself": "Myself",
+      "mySon": "My Son",
+      "myDaughter": "My Daughter",
+      "mySister": "My Sister",
+      "myBrother": "My Brother",
+      "myFriend": "My Friend",
+      "addOtherRelation": "Add Other Relation",
+      "selectRelation": "Select Relation",
+      "selectRelationPlaceholder": "Select relation"
+    },
+    "step1": {
+      "title": "About",
+      "highlight": "yourself",
+      "nameOf": "Name of",
+      "brideGroom": "Bride/Groom",
+      "bride": "Bride",
+      "groom": "Groom",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "day": "Day",
+      "month": "Month",
+      "year": "Year",
+      "dateOfBirth": "Date of Birth",
+      "currentAge": "Current Age"
+    },
+    "step2": {
+      "title": "Select",
+      "highlight": "Caste",
+      "religion": "Religion",
+      "selectReligion": "Select religion",
+      "selectCaste": "Select caste",
+      "caste": "Caste",
+      "enterCaste": "Enter your caste",
+      "subCaste": "Sub caste",
+      "otherTypeYourOwn": "Other (type your own)",
+      "selectCasteFirst": "Select caste first",
+      "enterSubCaste": "Enter your sub caste",
+      "livingIn": "Living In",
+      "cityPlaceholder": "Enter city / place",
+      "motherTongue": "Mother Tongue",
+      "selectMotherTongue": "Select mother tongue"
+    },
+    "step3": {
+      "title": "Contact",
+      "highlight": "details",
+      "mobile": "Mobile",
+      "enterMobile": "Enter mobile number",
+      "enterOtp": "Enter OTP",
+      "email": "Email (optional)",
+      "enterEmail": "Enter email",
+      "mobileVerified": "✓ Mobile verified",
+      "emailVerified": "✓ Email verified"
+    }
+  }
+}

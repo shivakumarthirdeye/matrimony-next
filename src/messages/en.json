@@ -1,0 +1,453 @@
+{
+  "Nav": {
+    "brand": {
+      "line1": "Shubha",
+      "line2": "Kalyana"
+    },
+    "redirecting": "Redirecting to your account...",
+    "aboutUs": "About Us",
+    "help": "Help",
+    "login": "Login",
+    "registerFree": "Register Free"
+  },
+  "Hero": {
+    "title": "Karnataka's Most Trusted Matchmaking",
+    "firstName": "First Name",
+    "firstNamePlaceholder": "Enter first name",
+    "mobileNumber": "Mobile Number",
+    "profileFor": "Matrimony Profile For",
+    "lookingFor": "Looking For",
+    "motherTongue": "Select your mother tongue",
+    "letsBegin": "Let's Begin",
+    "invalidName": "Enter a valid name (letters only)",
+    "invalidMobile": "Enter a valid 10-digit mobile number",
+    "nameRequired": "Please enter first name",
+    "mobileRequired": "Please enter mobile number",
+    "invalidIndianMobile": "Enter a valid Indian mobile number starting with 6, 7, 8 or 9"
+  },
+  "ComingSoon": {
+    "title": "We’re Coming Soon!",
+    "description": "Find your perfect life partner through trusted profiles and meaningful connections. Begin your journey towards love, trust, and a beautiful future together.",
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds",
+    "countdownLabel": "Time left until launch",
+    "liveTitle": "We’re Live!",
+    "liveSubtitle": "Welcome to Shubha Kalyana. Your journey begins today."
+  },
+  "LaunchLock": {
+    "registerTitle": "Registration opens at launch",
+    "registerMessage": "You can register once Shubha Kalyana goes live. We can’t wait to welcome you!",
+    "loginTitle": "Login opens at launch",
+    "loginMessage": "You can log in once Shubha Kalyana goes live. Please check back then.",
+    "opensOn": "Goes live on {date}",
+    "ok": "Okay",
+    "backHome": "Back to home"
+  },
+  "FAQ": {
+    "titleBold": "Everything you",
+    "titleNormal": "need to know !",
+    "items": [
+      {
+        "question": "Why to register on Shubhakalyana Matrimony?",
+        "answer": "Shubhakalyana Matrimony is Karnataka's leading matchmaking platform, committed to understanding the unique needs and challenges faced by individuals in their search for a life partner."
+      },
+      {
+        "question": "Is Shubhakalyana Matrimony is a trustworthy matchmaking platform?",
+        "answer": "YES, Shubhakalyana Matrimony is a highly trustworthy matchmaking platform with a profile verification process. Shubhakalyana.com ensures a safe and reliable experience and it offers a modern and personalized approach to finding a life partner."
+      },
+      {
+        "question": "How to register on Shubhakalyana Matrimony?",
+        "answer": "To register, simply log in at Shubhakalyana.com or download the Shubha Kalyana app from the Play Store or App Store, and complete your profile by filling in the required details."
+      },
+      {
+        "question": "Does Shubhakalyana Matrimony offer free registration?",
+        "answer": "YES. Registration on Shubhakalyana matrimony is absolutely FREE."
+      },
+      {
+        "question": "What is the difference between free membership vs paid membership?",
+        "answer": "",
+        "sections": [
+          {
+            "heading": "\"Free Membership\" allows you to..",
+            "points": [
+              "Create a profile",
+              "Can browse and view the basic information of other profiles."
+            ]
+          },
+          {
+            "heading": "\"Paid membership\" offers you a lot more...",
+            "points": [
+              "Can view complete profile details, including contact information, address, and photos.",
+              "Can chat with an interested profile once the request has been accepted by that profile.",
+              "Can send messages to interested profiles and respond to messages they receive.",
+              "Search for matches by religion, city, community, education and many other specific parameters.",
+              "Priority customer support."
+            ]
+          }
+        ]
+      },
+      {
+        "question": "How does a profile have the \"Verified\" tag on Shubhakalyana Matrimony?",
+        "answer": "A profile is awarded the 'Verified' tag only after completing Aadhaar and selfie video authentication, followed by verification of government-issued documents by our dedicated verification team."
+      }
+    ]
+  },
+  "AppDownload": {
+    "title": "Stay Closer To Your Perfect Match!",
+    "subtitle": "Manage your matches and conversations easily from anywhere.",
+    "downloadNow": "Download the Application Now"
+  },
+  "Feature": {
+    "titlePrefix": "What Makes",
+    "titleBrand": "Shubha Kalyana",
+    "titleSuffix": "Special?",
+    "items": [
+      {
+        "line1": "Verified",
+        "line2": "Profiles"
+      },
+      {
+        "line1": "Caste-Based",
+        "line2": "Matchmaking"
+      },
+      {
+        "line1": "Relationship",
+        "line2": "Manager Support"
+      }
+    ]
+  },
+  "Contact": {
+    "titleBold": "Contact",
+    "titleNormal": "Us !",
+    "name": "Name",
+    "namePlaceholder": "Enter your name",
+    "phoneNumber": "Phone Number",
+    "phonePlaceholder": "+91",
+    "message": "Message",
+    "messagePlaceholder": "Write your message",
+    "sendMessage": "Send Message",
+    "sending": "Sending...",
+    "successAlert": "Message sent successfully!",
+    "errorAlert": "Could not send message. Please try again."
+  },
+  "CasteBrowse": {
+    "titleBold": "Browse",
+    "titleNormal": "Community-specific Connections",
+    "castes": [
+      { "slug": "lingayat", "label": "Lingayatha" },
+      { "slug": "vokkaliga", "label": "Vokkaliga" },
+      { "slug": "kuruba", "label": "Kuruba" },
+      { "slug": "brahmin", "label": "Brahmin" },
+      { "slug": "bunt", "label": "Bunts" },
+      { "slug": "vishwakarma", "label": "Vishwakarma" },
+      { "slug": "bestha", "label": "Bestha" },
+      { "slug": "ediga", "label": "Ediga" },
+      { "slug": "marata", "label": "Marata" },
+      { "slug": "golla-yadava", "label": "Golla (Yadava)" },
+      { "slug": "uppara", "label": "Uppara" },
+      { "slug": "sc", "label": "SC" },
+      { "slug": "st", "label": "ST" }
+    ]
+  },
+  "Footer": {
+    "brand": {
+      "line1": "Shubha",
+      "line2": "Kalyana"
+    },
+    "tagline": "Helping individuals and families find trustworthy and meaningful marital bonds.",
+    "contactUsAt": "Contact Us At",
+    "quickLinksTitle": "Quick Links",
+    "quickLinks": [
+      { "label": "Home", "href": "/" },
+      { "label": "Search Partner", "href": "/search" },
+      { "label": "Membership Plans", "href": "/membership" },
+      { "label": "About Us", "href": "/about" },
+      { "label": "Contact Us", "href": "/contact" }
+    ],
+    "casteLinksTitle": "Community Links",
+    "casteLinks": [
+      { "label": "Lingayatha Matrimony", "href": "/lingayat" },
+      { "label": "Vokkaliga Matrimony", "href": "/vokkaliga" },
+      { "label": "Kuruba Matrimony", "href": "/kuruba" },
+      { "label": "Brahmin Matrimony", "href": "/brahmin" },
+      { "label": "Bunts Matrimony", "href": "/bunt" },
+      { "label": "Vishwakarma Matrimony", "href": "/vishwakarma" },
+      { "label": "Bestha Matrimony", "href": "/bestha" },
+      { "label": "Ediga Matrimony", "href": "/ediga" },
+      { "label": "Marata Matrimony", "href": "/marata" },
+      { "label": "Golla (Yadava) Matrimony", "href": "/golla-yadava" },
+      { "label": "Uppara Matrimony", "href": "/uppara" },
+      { "label": "SC Matrimony", "href": "/sc" },
+      { "label": "ST Matrimony", "href": "/st" }
+    ],
+    "supportLinksTitle": "Support & Legal",
+    "supportLinks": [
+      { "label": "Privacy Policy", "href": "/privacy" },
+      { "label": "Terms & Conditions", "href": "/terms" },
+      { "label": "Refund Policy", "href": "/refund" },
+      { "label": "Report User", "href": "/report" }
+    ],
+    "downloadAppTitle": "Download Our App",
+    "downloadAppTagline": "Browse matches and stay connected anytime.",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "copyright": "© 2026 Shubhakalyana. All rights reserved."
+  },
+  "CastePage": {
+    "findMeaningful": "Find Meaningful",
+    "matchesSuffix": "Matches",
+    "createProfile": "Create Profile",
+    "browseMatches": "Browse Matches",
+    "exploreBold": "Explore",
+    "exploreSubtitle": "Caste-based matrimony profiles",
+    "casteIndicatorLabel": "Caste",
+    "statActiveProfiles": "Active {caste} Profiles",
+    "statVerifiedMembers": "Verified Members",
+    "statInterestsSent": "Interests Sent",
+    "statSuccessfulConnections": "Successful Connections",
+    "descriptionTemplate": "Verified profiles and secure matchmaking experience tailored specifically for the {caste} community."
+  },
+  "about": {
+    "hero": {
+      "titleHighlight": "About",
+      "titleRest": "Us",
+      "description": "We are a matrimonial platform focused on helping individuals and families find genuine, compatible life partners through verified profiles and a structured matchmaking process."
+    },
+    "carousel": {
+      "imageAlt": "Matrimony Photo",
+      "prev": "Previous Image",
+      "next": "Next Image"
+    },
+    "story": {
+      "titleHighlight": "Our",
+      "titleRest": "Story",
+      "p1": "Shubhakalyana Matrimony Services Private Limited is Karnataka's leading matchmaking platform, committed to helping individuals and families find suitable life partners through a trustworthy, transparent, and personalized experience.",
+      "highlight1": "We believe every successful marriage begins with the right connection.",
+      "p2": "Choosing the right partner should be based on trust, compatibility, and shared values. Marriage is not just the union of two individuals—it is the coming together of two families, cultures, and dreams.",
+      "p3": "With a commitment to integrity, privacy, and excellence, we carefully assist our members in finding partners who share their values, aspirations, and life goals. By combining traditional family values with modern technology, we make the journey of finding a life partner simple, safe, and stress-free.",
+      "p4": "Our platform combines advanced technology with personalized support to make partner searching safe, meaningful, and user-friendly. Every profile is handled with utmost care and privacy, ensuring a reliable experience for our members.",
+      "p5": "We are more than just a matrimony platform—we are a trusted companion in one of life's most important decisions.",
+      "missionTitle": "Our Mission:",
+      "missionDesc": "To provide a secure, trustworthy, and effective matchmaking platform for individuals and families while upholding values of trust, integrity, and excellence.",
+      "promiseTitle": "Our Promise:",
+      "promiseDesc": "“Every profile represents a dream, every connection is built on trust, and every successful match is a step towards a lifetime of happiness.”",
+      "visionTitle": "Our Vision:",
+      "visionDesc": "To become one of the most trusted matrimonial service providers by creating meaningful connections that lead to happy and lasting marriages.",
+      "tagline": "Shubhakalyana Matrimony Private Limited – Connecting Hearts, Uniting Families, Creating Lifetime Bonds."
+    },
+    "values": {
+      "titlePrefix": "Why Choose",
+      "titleHighlight": "Shubhakalyana Matrimony?",
+      "subtitle": "Our Core Values…",
+      "item1Bold": "Verified & Authentic Profiles:",
+      "item1Text": "Building trust and confidence through authenticity and transparency.",
+      "item2Bold": "Safe & Secure Platform:",
+      "item2Text": "Protecting member information with strict privacy measures.",
+      "item3Bold": "Personalized Support & Guidance:",
+      "item3Text": "Handling every interaction with honesty and professionalism.",
+      "item4Bold": "Customer-First Approach:",
+      "item4Text": "Dedicated commitment to delivering quality service and continuous support.",
+      "item5Bold": "Ethical & Transparent Practices:",
+      "item5Text": "Continuously improving to provide the best matchmaking experience.",
+      "item6Text": "Focusing on long-term compatibility and meaningful, lasting relationships.",
+      "bannerLine1": "“Connecting the right people. Creating happy families. Celebrating lifelong togetherness.”",
+      "bannerLine2": "“Where trust meets tradition and every couple begins a new journey.”"
+    },
+    "brand": {
+      "logoAlt": "Shubhakalyana Logo",
+      "titlePrefix": "About",
+      "titleHighlight": "Shubhakalyana",
+      "mission": "To create a safe and reliable space where people can find serious relationships with confidence, clarity, and trust"
+    },
+    "trust": {
+      "titlePrefix": "Why",
+      "titleHighlight": "Families Trust",
+      "titleSuffix": "Us",
+      "subtitle": "Uniting families with transparency and care.",
+      "cards": {
+        "verified": {
+          "title": "100% Verified Profiles",
+          "desc": "Every profile undergoes thorough background checks."
+        },
+        "secure": {
+          "title": "Safe & Secure",
+          "desc": "Your data privacy is strictly protected."
+        },
+        "caste": {
+          "title": "Community Specific",
+          "desc": "Find appropriate matches based on traditional values."
+        },
+        "transparent": {
+          "title": "Transparent Process",
+          "desc": "No hidden costs or unverified details."
+        }
+      }
+    },
+    "faq": {
+      "titleHighlight": "Everything",
+      "titleSuffix": "you need to know !",
+      "items": [
+        {
+          "question": "Why to register on Shubhakalyana Matrimony?",
+          "answer": "Shubhakalyana Matrimony is Karnataka’s leading matchmaking platform, committed to understanding the requirements of individuals and families to find their ideal life partner."
+        },
+        {
+          "question": "Is Shubhakalyana Matrimony is a trustworthy matchmaking platform?",
+          "answer": "YES, Shubhakalyana Matrimony is a highly trustworthy matchmaking platform with a profile verification process. Shubhakalyana.com ensures a safe and reliable experience and it offers a modern and personalized approach to matchmaking."
+        },
+        {
+          "question": "How to register on Shubhakalyana Matrimony?",
+          "answer": "To register, simply log in at Shubhakalyana.com or download the Shubha Kalyana app from the Play Store or App Store, and complete your profile by filling in the required details."
+        },
+        {
+          "question": "Does Shubhakalyana Matrimony offer free registration?",
+          "answer": "YES. Registration on Shubhakalyana matrimony is absolutely FREE."
+        },
+        {
+          "question": "What is the difference between free membership vs paid membership?",
+          "answer": "\"Free Membership\" allows you to:\n1. Create a profile\n2. Browse and view the basic information of other profiles.\n\n\"Paid membership\" offers you a lot more:\n1. Can view complete profile details, including contact information, address, and photos.\n2. Can chat with an interested profile once the request has been accepted by that profile.\n3. Can send messages to interested profiles and respond to messages they receive.\n4. Search for matches by religion, city, community, education and many other specific parameters.\n5. Priority customer support."
+        },
+        {
+          "question": "How does a profile have the “Verified” tag on Shubhakalyana Matrimony?",
+          "answer": "A profile is awarded the ‘Verified’ tag only after completing verification, followed by verification of government-issued documents by our dedicated verification team."
+        }
+      ]
+    },
+    "contact": {
+      "titleHighlight": "Contact",
+      "titleSuffix": "Us !",
+      "imageAlt": "Wedding Couple",
+      "form": {
+        "nameLabel": "Name",
+        "namePlaceholder": "Enter your name",
+        "phoneLabel": "Phone Number",
+        "phonePlaceholder": "+91",
+        "messageLabel": "Message",
+        "messagePlaceholder": "Write your message",
+        "submitButton": "Send Message"
+      }
+    }
+  },
+  "login": {
+    "welcomeBack": "Welcome Back",
+    "mobileOrEmailPlaceholder": "Enter mobile number or email ID",
+    "continue": "Continue",
+    "pleaseWait": "Please wait...",
+    "logInWithOtp": "Log In with OTP",
+    "enterMpin": "Enter MPIN",
+    "logIn": "Log In",
+    "forgotMpin": "Forgot MPIN?",
+    "back": "Back",
+    "logInWithOtpTitle": "Log In with OTP",
+    "otpSentTo": "We will send an OTP to {mobile} to log in",
+    "enterOtp": "Enter OTP",
+    "verifying": "Verifying...",
+    "resendOtp": "Resend OTP",
+    "testingOtpLabel": "Testing OTP",
+    "testingOtpDefaultMessage": "This will be hidden when a third-party service is integrated. For now, here is your OTP.",
+    "brandName": "Shubha Kalyana",
+    "tagline": "Find Your Perfect Life Partner",
+    "reviewTitle": "Profile Under Review",
+    "reviewBody": "Your profile is currently under review. You will be able to log in once it has been approved.",
+    "reviewThanks": "Thank you for your patience.",
+    "ok": "OK",
+    "kindlySignUp": "Kindly Sign Up.",
+    "errors": {
+      "mobileRequired": "Mobile number or email is required",
+      "invalidEmail": "Enter a valid email address",
+      "invalidMobile": "Enter a valid 10-digit mobile number",
+      "mpinRequired": "MPIN is required",
+      "otpRequired": "OTP is required"
+    }
+  },
+  "onboarding": {
+    "review": {
+      "title": "Profile Under Review",
+      "body": "Your profile is currently under review. You will be able to log in once it has been approved.",
+      "thanks": "Thank you for your patience.",
+      "ok": "OK"
+    },
+    "common": {
+      "continue": "Continue",
+      "submit": "Submit",
+      "pleaseWait": "Please wait...",
+      "sending": "Sending...",
+      "verifying": "Verifying...",
+      "verify": "Verify",
+      "getOtp": "Get OTP",
+      "resend": "Resend",
+      "enterOtp": "Enter OTP",
+      "chooseFromListInstead": "Choose from list instead",
+      "agreementPrefix": "By creating an account, you agree to our",
+      "privacyPolicy": "Privacy Policy",
+      "and": "and",
+      "tc": "T&C",
+      "disclaimer": "Shubhakalyana is built for genuine match makers. Any falsification or commercial use or marriage bureaus are strictly prohibited & may reported to law enforcement",
+      "closeTitle": "Close registration?",
+      "closeNo": "No, continue",
+      "closeYes": "Yes, close"
+    },
+    "step0": {
+      "title": "This",
+      "highlight": "profile",
+      "suffix": "is for ?",
+      "gender": "Gender",
+      "male": "Male",
+      "female": "Female",
+      "myself": "Myself",
+      "mySon": "My Son",
+      "myDaughter": "My Daughter",
+      "mySister": "My Sister",
+      "myBrother": "My Brother",
+      "myFriend": "My Friend",
+      "addOtherRelation": "Add Other Relation",
+      "selectRelation": "Select Relation",
+      "selectRelationPlaceholder": "Select relation"
+    },
+    "step1": {
+      "title": "About",
+      "highlight": "yourself",
+      "nameOf": "Name of",
+      "brideGroom": "Bride/Groom",
+      "bride": "Bride",
+      "groom": "Groom",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "day": "Day",
+      "month": "Month",
+      "year": "Year",
+      "dateOfBirth": "Date of Birth",
+      "currentAge": "Current Age"
+    },
+    "step2": {
+      "title": "Select",
+      "highlight": "Caste",
+      "religion": "Religion",
+      "selectReligion": "Select religion",
+      "selectCaste": "Select caste",
+      "caste": "Caste",
+      "enterCaste": "Enter your caste",
+      "subCaste": "Sub caste",
+      "otherTypeYourOwn": "Other (type your own)",
+      "selectCasteFirst": "Select caste first",
+      "enterSubCaste": "Enter your sub caste",
+      "livingIn": "Living In",
+      "cityPlaceholder": "Enter city / place",
+      "motherTongue": "Mother Tongue",
+      "selectMotherTongue": "Select mother tongue"
+    },
+    "step3": {
+      "title": "Contact",
+      "highlight": "details",
+      "mobile": "Mobile",
+      "enterMobile": "Enter mobile number",
+      "enterOtp": "Enter OTP",
+      "email": "Email (optional)",
+      "enterEmail": "Enter email",
+      "mobileVerified": "✓ Mobile verified",
+      "emailVerified": "✓ Email verified"
+    }
+  }
+}

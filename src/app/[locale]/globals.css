@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --font-sans: var(--font-outfit);
+  --font-mono: var(--font-geist-mono);
+  --font-yeseva: var(--font-yeseva);
+  --font-outfit: var(--font-outfit);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-outfit), Arial, Helvetica, sans-serif;
+}
+
+@keyframes session-progress {
+  0% {
+    transform: translateX(-120%);
+  }
+
+  100% {
+    transform: translateX(240%);
+  }
+}
+
+/* =====================================================
+   TERMS & CONDITIONS TEXT ALIGNMENT
+   ===================================================== */
+
+.terms-page p,
+.terms-page .content,
+.terms-page .description {
+  text-align: justify;
+  text-justify: inter-word;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+
+/* Keep headings and titles normally aligned */
+.terms-page h1,
+.terms-page h2,
+.terms-page h3,
+.terms-page h4,
+.terms-page h5,
+.terms-page h6 {
+  text-align: left;
+}
+
+/* On mobile, left alignment gives better readability */
+@media (max-width: 768px) {
+  .terms-page p,
+  .terms-page .content,
+  .terms-page .description {
+    text-align: left;
+  }
+}
