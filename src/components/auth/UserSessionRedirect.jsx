@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import { HeartHandshake } from "lucide-react";
 import { useTranslations } from "next-intl";
 
-
 const API_BASE_URL =
   process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
 
