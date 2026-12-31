@@ -1,10 +1,11 @@
 import { NextResponse } from "next/server";
 import createIntlMiddleware from "next-intl/middleware";
 import { routing } from "./i18n/routing";
+import { API_ORIGIN } from "./lib/apiConfig";
 
 const intlMiddleware = createIntlMiddleware(routing);
 
-const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
+const API_BASE_URL = API_ORIGIN;
 const USER_APP_URL =
   process.env.NEXT_PUBLIC_ONBOARDING_APP_URL || "http://localhost:5173";
 const AUTH_PATHS = ["/login"];

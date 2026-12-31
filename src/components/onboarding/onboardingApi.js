@@ -1,17 +1,9 @@
 // src/components/onboarding/onboardingApi.js
 
 import axios from "axios";
+import { API_ORIGIN } from "@/lib/apiConfig";
 
-const API_BASE = process.env.NEXT_PUBLIC_API_URL;
-
-if (typeof window !== "undefined" && !API_BASE) {
-  // eslint-disable-next-line no-console
-  console.warn(
-    "[onboardingApi] NEXT_PUBLIC_API_URL is not set. " +
-      "Requests will be sent to a relative path and will likely fail " +
-      "with a network/CORS error (which logs as an empty object)."
-  );
-}
+const API_BASE = API_ORIGIN;
 
 const api = axios.create({
   baseURL: API_BASE,

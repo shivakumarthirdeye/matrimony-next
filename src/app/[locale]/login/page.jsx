@@ -4,8 +4,9 @@ import { Suspense, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { getOnboardingLangParam } from "@/lib/onboardingLanguage";
+import { API_ORIGIN } from "@/lib/apiConfig";
 
-const API_BASE_URL = `${process.env.NEXT_PUBLIC_API_URL}/api/v1/auth`;
+const API_BASE_URL = `${API_ORIGIN}/api/v1/auth`;
 
 const USER_APP_URL =
   process.env.NEXT_PUBLIC_ONBOARDING_APP_URL || "http://localhost:5173";
